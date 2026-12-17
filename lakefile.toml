@@ -1,0 +1,53 @@
+name = "leanproof"
+version = "0.1.0"
+defaultTargets = [
+  "WL", "SRG", "Neumaier", "Metsch", "KLMP", "SRGLogUpperBound",
+  "SRGLogLowerBound", "SRGLogBounds"
+]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.1"
+
+# Weisfeiler–Leman: the definition of k-WL and of the WL dimension, colour refinement,
+# individualisation, and the bijective pebble game.
+[[lean_lib]]
+name = "WL"
+
+# Strongly regular graphs: parameters and eigenvalues, trivial SRGs, partial geometries,
+# Latin square graphs, Steiner systems, smallest eigenvalue -2.
+[[lean_lib]]
+name = "SRG"
+
+# Neumaier's theorems (1979): μ ≤ m³(2m - 3) for SRGs with smallest eigenvalue -m, and
+# s ≤ (t - α + 1)²(2α - 1) for partial geometries pg(s, t, α).
+[[lean_lib]]
+name = "Neumaier"
+
+# Metsch's theorem (1991), weak form: under two parameter conditions, every edge of an SRG lies
+# in a large clique.
+[[lean_lib]]
+name = "Metsch"
+
+
+# The Koolen–Lv–Markowsky–Park theorem: a primitive SRG with smallest eigenvalue -m and
+# λ > 3mμ is a net or the block graph of a Steiner 2-design. Uses Neumaier and Metsch.
+[[lean_lib]]
+name = "KLMP"
+
+# Theorems 1.1 and 1.3 cover WL dimension, colour refinement and automorphisms.
+[[lean_lib]]
+name = "SRGLogUpperBound"
+
+# Theorem 1.2: WL dimension of SRGs is Ω(log n).
+[[lean_lib]]
+name = "SRGLogLowerBound"
+
+# Maximum dimension by order.
+[[lean_lib]]
+name = "SRGLogBounds"
