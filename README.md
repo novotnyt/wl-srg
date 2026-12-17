@@ -1,7 +1,6 @@
 # Weisfeiler–Leman dimension of strongly regular graphs
 
-This Lean 4 project formalises the main statements in
-[`wl-srg-version5.tex`](../wl-srg-version5.tex). Start with
+This Lean 4 project formalises the main statements. Start with
 [`SRGLogBounds.lean`](SRGLogBounds.lean). The theorem
 `SRGLogBounds.logarithmic_bounds` proves that the maximum WL dimension of an
 SRG of order `n` is at most `C log₂ n` for all `n ≥ 2` and at least
